@@ -1,5 +1,5 @@
-const CODE_CACHE = 'arcana-code-v0.2.3';
-const MEDIA_CACHE = 'arcana-media-v1';
+const CODE_CACHE = 'arcana-code-v0.3.0';
+const MEDIA_CACHE = 'arcana-media-v2';
 const MEDIA_EXT_RE = /\.(png|jpe?g|webp|mp3|ogg|wav)$/i;
 
 self.addEventListener('install', () => {
